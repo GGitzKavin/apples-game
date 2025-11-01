@@ -132,8 +132,12 @@ export default function GameCanvas({ username, onGameOver }) {
       </div>
 
       <div
-        className="bg-sky-50 rounded-lg shadow-md relative overflow-hidden w-full"
-        style={{ width: canvasWidth, height: canvasHeight }}
+        className="rounded-lg shadow-md relative overflow-hidden w-full bg-cover bg-center"
+        style={{
+          width: canvasWidth,
+          height: canvasHeight,
+          backgroundImage: `url(${process.env.PUBLIC_URL + '/f1.jpg'})`
+        }}
         ref={canvasRef}
       >
         {objects.map(o => (
